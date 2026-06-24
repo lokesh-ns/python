@@ -1,4 +1,4 @@
-# Inbuilt string fucntions
+# String Fucntions
 
 ### **Section 1: `split()`**
 
@@ -6,6 +6,10 @@
 text = "apple banana cherry"
 words = text.split(" ")
 # Output: ['apple', 'banana', 'cherry']
+
+text = "apple banana cherry"
+print(text.split(' ')[0])
+# Output: apple
 
 ```
 

@@ -2,5 +2,5 @@
 
 * [Python](README.md)
   * [Strings](readme/strings/README.md)
-    * [Inbuilt string fucntions](readme/strings/inbuilt-string-fucntions.md)
+    * [String Fucntions](readme/strings/string-fucntions.md)
     * [Interview Questions](readme/strings/interview-questions.md)
